@@ -3,7 +3,7 @@ name = "edgetools-revkit2-webui"
 version = "0.9.0"
 edition = "2021"
 description = "RevKit2 Studio — local CTFer reverse-engineering workbench (structured F pseudocode, CFG, Win32/GDB dynamic debugger, .rkproj persistence, crypto solver & patching)"
-license = "GPL-3.0-or-later"
+license-file = "LICENSE"
 
 [[bin]]
 name = "edgetools-revkit2-webui"
